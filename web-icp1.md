@@ -58,7 +58,7 @@
 
 ### WEBSTORM IDE SIGN UP:
 
-<img src="https://user-images.githubusercontent.com/89666957/131434162-0ab1cb60-6c56-41d2-b4a3-40120d3ea9cb.png" alt="alt text" width="700" height="350">
+<img src="https://user-images.githubusercontent.com/46681107/131437688-12c15cc3-7014-444f-b541-8bce39f14200.png" alt="alt text" width="700" height="350">
 
 ## WEBSTORM INSTALLATION:
 
@@ -74,9 +74,6 @@
 
 <img src="https://user-images.githubusercontent.com/89666957/131434589-cb868978-3720-4425-a007-64aa07dac5e7.png" alt="alt text" width="700" height="350">
 
-### LICENCE ACTIVATION:
-
-<img src="https://user-images.githubusercontent.com/89666957/131434658-868ae376-ce04-47d3-81ad-075517208f12.png" alt="alt text" width="700" height="350">
 
 ### INSTALLATION COMPLETED:
 
@@ -90,8 +87,8 @@ I have created a new project WEB
 
 ### Create html file:
 
-<img src="https://user-images.githubusercontent.com/89666957/131435110-ba83d1b6-99d8-4b36-a9c9-6e59fb65ac38.png" alt="alt text" width="700" height="350">
+<img src="https://user-images.githubusercontent.com/46681107/131437941-e0b92edb-7637-4e57-995e-d783f7ec07d7.png" alt="alt text" width="700" height="350">
 
 ### Run html file:
 
-<img src="https://user-images.githubusercontent.com/89666957/131435215-1fe807d2-1a49-456d-8d86-7245273914bb.png" alt="alt text" width="700" height="350">
+<img src="https://user-images.githubusercontent.com/46681107/131438033-10751716-04a2-46e9-856c-0fc12bff8454.png" alt="alt text" width="700" height="350">
