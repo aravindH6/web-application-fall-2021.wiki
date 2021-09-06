@@ -53,4 +53,4 @@ An introduction to HTML and CSS
 <img src="https://user-images.githubusercontent.com/46681107/132156200-480d4034-e42c-4e84-9e2e-86c390297c74.png" alt="alt text" width="700" height="350">
 
 ## References:
-task 2 code provided by cource.* 
+task 2 code provided by cource.
