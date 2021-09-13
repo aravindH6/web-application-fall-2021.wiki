@@ -39,7 +39,4 @@ For task 2, replicate similar page to given mockup (images and words of your cho
 
 <img src="https://user-images.githubusercontent.com/46681107/133032318-38bb40bd-c4d3-436e-a847-6b3a62812885.png" alt="alt text" width="700" height="350">
 
-
-<img src="https://user-images.githubusercontent.com/46681107/133032318-38bb40bd-c4d3-436e-a847-6b3a62812885.png" alt="alt text" width="700" height="350">
-
 <img src="https://user-images.githubusercontent.com/46681107/133032512-b4880a51-174d-483f-9933-d641c52ddee5.png" alt="alt text" width="700" height="350">
