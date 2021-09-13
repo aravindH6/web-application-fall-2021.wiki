@@ -37,6 +37,9 @@ For task 2, replicate similar page to given mockup (images and words of your cho
 
 <img src="https://user-images.githubusercontent.com/46681107/133032005-58198942-134e-4f0e-9f0b-4972e966b21d.png" alt="alt text" width="700" height="350">
 
-<img src="https://user-images.githubusercontent.com/46681107/133032025-d965d1c4-f7a4-4cf5-aa9a-46b57f26dad5.png" alt="alt text" width="700" height="350">
+<img src="https://user-images.githubusercontent.com/46681107/133032318-38bb40bd-c4d3-436e-a847-6b3a62812885.png" alt="alt text" width="700" height="350">
 
 
+<img src="https://user-images.githubusercontent.com/46681107/133032318-38bb40bd-c4d3-436e-a847-6b3a62812885.png" alt="alt text" width="700" height="350">
+
+<img src="https://user-images.githubusercontent.com/46681107/133032408-07fc6d56-438e-4669-bcd9-b4df8596d4f9.png" alt="alt text" width="700" height="350">
