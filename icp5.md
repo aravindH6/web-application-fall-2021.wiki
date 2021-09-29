@@ -58,4 +58,4 @@ Please find the below screenshot for Count down timer Html - Part
 
 ## After changing the timings
 
-<img src="https://user-images.githubu
+<img src="https://user-images.githubusercontent.com/77810354/108794523-d64a8f00-75ab-11eb-91a2-8639339ba3fc.PNG" alt="alt text" width="700" height="350">
